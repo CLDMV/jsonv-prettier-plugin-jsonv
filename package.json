@@ -30,7 +30,7 @@
 		}
 	},
 	"scripts": {
-		"build": "tsup",
+		"build": "node scripts/build.mjs",
 		"build:ci": "npm run lint --if-present && npm run format:check --if-present && npm run build && npm run test:types",
 		"types:build": "tsc -p .configs/tsconfig.types.jsonc",
 		"types:check": "tsc -p .configs/tsconfig.types.jsonc --noEmit",
@@ -72,10 +72,10 @@
 		"@eslint/json": "^2.1.0",
 		"@eslint/markdown": "^8.0.3",
 		"@vitest/coverage-v8": "^5.0.0",
+		"esbuild": "^0.28.2",
 		"eslint": "^10.14.0",
 		"globals": "^17.14.0",
 		"prettier": "^3.9.9",
-		"tsup": "^9.0.0",
 		"typescript": "^6.0.3",
 		"vitest": "^5.0.0"
 	},

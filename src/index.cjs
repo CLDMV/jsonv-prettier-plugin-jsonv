@@ -21,7 +21,7 @@
  * returns the plugin object itself, which is what Prettier expects from a CommonJS plugin. The shim also sets
  * `.default` and `.plugin` on it, pointing back at itself, so `require(x).default` and `require(x).plugin` work.
  *
- * tsup.config.mjs copies this file verbatim to dist/index.cjs. Its `require("./index.mjs")` resolves to the
+ * scripts/build.mjs copies this file verbatim to dist/index.cjs. Its `require("./index.mjs")` resolves to the
  * sibling src/index.mjs in a checkout and to the built ESM entry in dist/.
  *
  * @module @cldmv/prettier-plugin-jsonv
