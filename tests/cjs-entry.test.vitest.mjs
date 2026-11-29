@@ -41,16 +41,20 @@ describe("src/index.cjs", () => {
 	it("exports the plugin object, with the same shape as the ESM entry", () => {
 		expect(plugin).toBe(namedPlugin);
 		const cjs = require("../src/index.cjs");
-		expect(Object.keys(cjs).sort()).toEqual(Object.keys(plugin).sort());
-		expect(Object.keys(cjs).sort()).toEqual(["languages", "options", "parsers", "printers"]);
+		const own = (obj) =>
+			Object.keys(obj)
+				.filter((key) => key !== "default" && key !== "plugin")
+				.sort();
+		expect(own(cjs)).toEqual(own(plugin));
+		expect(own(cjs)).toEqual(["languages", "options", "parsers", "printers"]);
 		expect(cjs.languages).toEqual(plugin.languages);
 		expect(cjs.options).toEqual(plugin.options);
 		expect(Object.keys(cjs.parsers)).toEqual(Object.keys(plugin.parsers));
 		expect(Object.keys(cjs.printers.jsonv).sort()).toEqual(Object.keys(plugin.printers.jsonv).sort());
 		expect(cjs.parsers.jsonv.astFormat).toBe("jsonv");
-		// The plugin object itself, not the module object: no `default` / `plugin` keys hang off it.
-		expect(cjs.default).toBeUndefined();
-		expect(cjs.plugin).toBeUndefined();
+		// The plugin object itself, not the module object, with `.default` and `.plugin` pointing back at it.
+		expect(cjs.default).toBe(cjs);
+		expect(cjs.plugin).toBe(cjs);
 		expect(cjs.__esModule).toBeUndefined();
 	});
 
