@@ -10,7 +10,7 @@ A Prettier plugin for formatting [JSONV](https://github.com/CLDMV/jsonv) files.
 
 ### Latest: v1.2.6 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 1.11.7, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#120](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/120), [#122](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/122), [#123](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/123)). The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#120](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/120), [#122](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/122), [#123](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/123), [#125](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/125)). The published package is unchanged.
 - [View full v1.2.6 Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.6.md)
 
 ### Recent Releases
