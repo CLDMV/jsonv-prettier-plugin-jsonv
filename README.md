@@ -10,7 +10,7 @@ A Prettier plugin for formatting [JSONV](https://github.com/CLDMV/jsonv) files.
 
 ### Latest: v1.2.7 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#130](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/130), [#132](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/132)). Dev dependency only; no runtime code changed.
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.3, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#130](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/130), [#132](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/132), [#136](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/136)). Dev dependency only; no runtime code changed.
 - [View full v1.2.7 Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.7.md)
 
 ### Recent Releases
