@@ -8,17 +8,17 @@ A Prettier plugin for formatting [JSONV](https://github.com/CLDMV/jsonv) files.
 
 ## ✨ What's New
 
-### Latest: v1.2.6 (December 2026)
+### Latest: v1.2.7 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.1.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#120](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/120), [#122](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/122), [#123](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/123), [#125](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/125)). The published package is unchanged.
-- [View full v1.2.6 Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.6.md)
+- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.4, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#130](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/130), [#132](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/132), [#134](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/134), [#136](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/136), [#138](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/138), [#139](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/139), [#141](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/pull/141)). `@cldmv/fix-headers` 2.9.0 and `@cldmv/configs` 1.8.1 come along too. Dev dependencies only; no runtime code changed.
+- [View full v1.2.7 Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.7.md)
 
 ### Recent Releases
 
+- **v1.2.6** (December 2026) — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.1.0, plus the `mark-implemented-dev` workflow; no runtime change ([Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.6.md))
 - **v1.2.5** (December 2026) — `require()` keeps `.default` and `.plugin`; formatting is unchanged ([Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.5.md))
 - **v1.2.4** (November 2026) — CI configuration only: `dependabot.yml` takes the CLDMV/.github v4.47.0 groups; the published package is the same as v1.2.3 ([Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.4.md))
 - **v1.2.3** (November 2026) — the CommonJS entry is the generic CLDMV shim, with `require()` unchanged; the suite also runs against `dist/`; CI cancels superseded runs; dev toolchain on `@cldmv/vitest-runner` 1.11.3 ([Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.3.md))
-- **v1.2.2** (November 2026) — tooling release: tests run against `src/` through the `prettier-plugin-jsonv-dev` condition via `devCondition()`, and the type scripts are split into `types:check` and `types:build`; formatting unchanged ([Changelog](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/blob/master/docs/changelog/v1/v1.2.2.md))
 
 📚 **For complete version history, see [docs/changelog/](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/tree/master/docs/changelog/) and the [GitHub Releases](https://github.com/CLDMV/jsonv-prettier-plugin-jsonv/releases).**
 
